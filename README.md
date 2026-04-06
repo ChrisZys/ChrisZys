@@ -1,8 +1,18 @@
+<div align="center">
+
 # ¡Hola! Soy Chris 👋
 
-### Full Stack Developer | Entusiasta del UI/UX | Productor Musical 🎧
+### Full Stack Developer | Entusiasta del UI/UX
 
-Me apasiona crear experiencias digitales donde el diseño impecable y la funcionalidad se encuentran. Mi filosofía como desarrollador es simple: **las cosas no solo deben funcionar al cien, también tienen que verse increíbles.** ---
+*Me apasiona crear experiencias digitales donde el diseño impecable y la funcionalidad se encuentran.*
+
+**Mi filosofía:** Las cosas no solo deben funcionar al cien, también tienen que verse increíbles. ✨
+
+</div>
+
+<br>
+
+---
 
 ### 💻 Sobre mí y mi código
 
@@ -11,26 +21,24 @@ Me apasiona crear experiencias digitales donde el diseño impecable y la funcion
 
 ---
 
+<div align="center">
+
 ### 🛠️ Mi Stack Tecnológico
 
 **Diseño & Frontend**
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
+<br>
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) 
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) 
+![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white) 
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
+<br>
 
 **Backend & Bases de Datos**
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
+<br>
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white) 
+![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge) 
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
----
-
-### 📊 Actividad en GitHub
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ChrisZys&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Estadísticas de Chris" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChrisZys&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Lenguajes más usados" />
 </div>
